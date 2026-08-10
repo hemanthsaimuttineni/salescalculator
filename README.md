@@ -19,6 +19,6 @@ To publish this project as a portfolio page via GitHub Pages:
 
 1. Create a GitHub repository and push this folder.
 2. Use the `docs/` folder for Pages (Settings → Pages → Source: `main` branch / `docs` folder).
-3. Your site will be available as `https://<your-username>.github.io/<repo-name>/`.
+3. Your site will be available as `https://github.com/hemanthsaimuttineni/salescalculator.git`.
 
-If you want, I can initialize git and commit these files locally for you, and help create & push a GitHub repo if you give authorization or run the shown commands locally.
+If you want, I can initialize git and commit these files locally for you, and help create & push a GitHub repo if you give authorization or run the shown commands locally
