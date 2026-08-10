@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sales Calculator
 
 This repository contains a simple `sales_calculator.py` script that computes total, average, highest and lowest sales, applies a discount, and prints results.
@@ -22,3 +23,4 @@ To publish this project as a portfolio page via GitHub Pages:
 3. Your site will be available as `https://github.com/hemanthsaimuttineni/salescalculator.git`.
 
 If you want, I can initialize git and commit these files locally for you, and help create & push a GitHub repo if you give authorization or run the shown commands locally
+
