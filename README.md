@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # Sales Calculator
 
 This repository contains a simple `sales_calculator.py` script that computes total, average, highest and lowest sales, applies a discount, and prints results.
